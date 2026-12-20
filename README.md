@@ -93,14 +93,14 @@ I'm a Computer Science graduate and Forward Deployed Engineer based in Bengaluru
 - Implemented and compared SVM and Naive Bayes classifiers.
 - Evaluated model performance and selected the best-performing approach.
 
-### [cervical-cancer-detection](https://github.com/sumeetpatil01/cervical-cancer-detection) — Cervical Cancer Detection Using Deep Learning
+### Cervical Cancer Detection Using Deep Learning
 **Python | TensorFlow | CNN | Flask**
 
 - Developed a CNN-based image classification application using cervical-cell images.
 - Trained and compared four architectures: Basic CNN, VGG16, ResNet50 and InceptionV3.
 - Integrated the trained classifier into a Flask application for image upload and classification.
 - Secured **1st place** in a department-level final-year project competition.
-- Co-authored a research paper published in IRJMETS, 2025.
+- Co-authored a research paper published in IRJMETS, 2025 ([DOI: 10.56726/IRJMETS66217](https://doi.org/10.56726/IRJMETS66217)).
 
 📄 [Read Research Paper (PDF)](https://www.irjmets.com/uploadedfiles/paper/issue_1_january_2025/66217/final/fin_irjmets1736768895.pdf)
 

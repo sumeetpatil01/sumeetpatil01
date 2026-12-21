@@ -1,0 +1,32 @@
+# LeetCode Practice
+
+Daily interview practice in **Java and Python** — 2–3 problems a day, with the
+approach noted for each so the pattern is easy to revise before interviews.
+
+## 22 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map + sorted key | [solution](python/group_anagrams.py) | [solution](java/GroupAnagrams.java) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Counter + frequency buckets | [solution](python/top_k_frequent.py) | [solution](java/TopKFrequent.java) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / suffix products | [solution](python/product_except_self.py) | [solution](java/ProductExceptSelf.java) |
+
+### Approaches
+
+**49. Group Anagrams** — Two strings are anagrams iff their sorted characters
+match. Use the sorted string (Python: tuple of sorted chars; Java: sorted
+`char[]` as a `String`) as a hash-map key and append each word to its group.
+Time O(n · k log k), space O(n · k) for n words of length k.
+
+**347. Top K Frequent Elements** — Count frequencies, then bucket values by
+frequency (bucket index = count, so no sorting is needed). Walk buckets from
+the highest frequency down and collect values until we have k.
+Time O(n), space O(n).
+
+**238. Product of Array Except Self** — For each index, answer = (product of
+everything before it) × (product of everything after it). One left-to-right
+pass stores prefix products in the output array; a right-to-left pass folds in
+the suffix product. No division, so zeroes need no special casing.
+Time O(n), space O(1) extra (output array aside).
+
+All three were submitted and **Accepted** on LeetCode on 22 Dec 2026.

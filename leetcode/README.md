@@ -10,6 +10,7 @@ approach noted for each so the pattern is easy to revise before interviews.
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map + sorted key | [solution](python/group_anagrams.py) | [solution](java/GroupAnagrams.java) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Counter + frequency buckets | [solution](python/top_k_frequent.py) | [solution](java/TopKFrequent.java) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / suffix products | [solution](python/product_except_self.py) | [solution](java/ProductExceptSelf.java) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set + run starts | [solution](python/longest_consecutive_sequence.py) | [solution](java/LongestConsecutiveSequence.java) |
 
 ### Approaches
 
@@ -29,4 +30,11 @@ pass stores prefix products in the output array; a right-to-left pass folds in
 the suffix product. No division, so zeroes need no special casing.
 Time O(n), space O(1) extra (output array aside).
 
-All three were submitted and **Accepted** on LeetCode on 22 Dec 2026.
+**128. Longest Consecutive Sequence** — Put every value in a hash set, then
+only count a run from a value whose predecessor is absent. That way each run
+is walked once from its first element rather than re-walked from every
+member, keeping the total work linear despite the nested-looking loop.
+Time O(n), space O(n).
+
+Problems 49, 347 and 238 were submitted and **Accepted** on LeetCode on
+22 Dec 2026; 128 was added the same day with local tests in both languages.

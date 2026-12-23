@@ -38,3 +38,17 @@ Time O(n), space O(n).
 
 Problems 49, 347 and 238 were submitted and **Accepted** on LeetCode on
 22 Dec 2026; 128 was added the same day with local tests in both languages.
+
+## 23 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + two pointers | [solution](python/three_sum.py) | [solution](java/ThreeSum.java) |
+
+**15. 3Sum** — Sort first, fix one value, then find the other two with
+pointers moving in from both ends of the remainder: move the left pointer
+up when the sum is too small, the right pointer down when it is too large.
+Sorting also makes de-duplication cheap — skip a fixed value equal to its
+predecessor, and after recording a triplet skip equal neighbours on both
+pointers so each unique triplet is emitted once.
+Time O(n²), space O(1) extra (output aside).

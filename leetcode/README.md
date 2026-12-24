@@ -52,3 +52,18 @@ Sorting also makes de-duplication cheap — skip a fixed value equal to its
 predecessor, and after recording a triplet skip equal neighbours on both
 pointers so each unique triplet is emitted once.
 Time O(n²), space O(1) extra (output aside).
+
+## 24 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers, move shorter wall | [solution](python/container_with_most_water.py) | [solution](java/ContainerWithMostWater.java) |
+
+**11. Container With Most Water** — Start with pointers at both ends.
+Area is capped by the shorter wall, so moving the taller wall inward only
+shrinks the width and can never help; always move the shorter wall, the
+only move that might find a taller one. Each step discards one candidate,
+so the scan is linear.
+Time O(n), space O(1). Verified locally in Python against the LeetCode
+examples plus edge cases (empty / single element); Java mirrors the same
+logic.

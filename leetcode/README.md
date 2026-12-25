@@ -67,3 +67,19 @@ so the scan is linear.
 Time O(n), space O(1). Verified locally in Python against the LeetCode
 examples plus edge cases (empty / single element); Java mirrors the same
 logic.
+
+## 25 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding window + last-seen map | [solution](python/longest_substring_without_repeating.py) | [solution](java/LongestSubstringWithoutRepeating.java) |
+
+**3. Longest Substring Without Repeating Characters** — Keep a sliding
+window of distinct characters and a map from each character to the last
+index where it appeared. When the next character already occurs inside the
+window, jump the left edge to just past that earlier occurrence rather
+than shrinking one step at a time; the left edge only moves forward, so
+the scan stays linear. The answer is the widest window seen.
+Time O(n), space O(min(n, alphabet size)). Verified locally in Python
+against the LeetCode examples plus edge cases (`"abba"`, `"dvdf"`, empty);
+Java mirrors the same logic.

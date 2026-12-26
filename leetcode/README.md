@@ -83,3 +83,18 @@ the scan stays linear. The answer is the widest window seen.
 Time O(n), space O(min(n, alphabet size)). Verified locally in Python
 against the LeetCode examples plus edge cases (`"abba"`, `"dvdf"`, empty);
 Java mirrors the same logic.
+
+## 26 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Sort by start + sweep | [solution](python/merge_intervals.py) | [solution](java/MergeIntervals.java) |
+
+**56. Merge Intervals** — Sort by start time first; after that, any interval
+that could overlap the current merged one must come next, so a single sweep
+suffices. If the next interval starts at or before the current end (touching
+counts, e.g. `[1,4]` and `[4,5]`), extend the end to the later of the two;
+otherwise it is disjoint and starts a new merged interval.
+Time O(n log n) for the sort, space O(n). Verified locally in Python against
+the LeetCode examples plus edge cases (unsorted input, fully nested,
+disjoint, single, empty); Java mirrors the same logic.

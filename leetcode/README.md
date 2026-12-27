@@ -98,3 +98,18 @@ otherwise it is disjoint and starts a new merged interval.
 Time O(n log n) for the sort, space O(n). Verified locally in Python against
 the LeetCode examples plus edge cases (unsorted input, fully nested,
 disjoint, single, empty); Java mirrors the same logic.
+
+## 27 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's algorithm | [solution](python/maximum_subarray.py) | [solution](java/MaximumSubarray.java) |
+
+**53. Maximum Subarray** — Kadane's algorithm: track the best sum of a
+subarray ending at the current index. At each value, either extend the
+previous run or start fresh here, whichever is larger — a negative running
+sum only drags down whatever follows, so restarting is never worse. The
+answer is the largest "ending here" sum seen in the scan.
+Time O(n), space O(1). Verified locally in Python against the LeetCode
+examples plus edge cases (all-negative, single element); Java mirrors the
+same logic.

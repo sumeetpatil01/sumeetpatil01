@@ -113,3 +113,20 @@ answer is the largest "ending here" sum seen in the scan.
 Time O(n), space O(1). Verified locally in Python against the LeetCode
 examples plus edge cases (all-negative, single element); Java mirrors the
 same logic.
+
+## 28 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS flood fill on grid | [solution](python/number_of_islands.py) | [solution](java/NumberOfIslands.java) |
+
+**200. Number of Islands** — Scan every cell; an unvisited land cell
+(`'1'`) must start a new island, so count it and flood-fill its whole
+connected component, marking visited land as `'0'` so it is never
+counted again. Connectivity is 4-directional, not diagonal, so two
+land cells touching only at a corner are separate islands. Each cell
+is visited at most once.
+Time O(rows × cols), space O(rows × cols) worst case for the DFS stack.
+Verified locally in Python against the LeetCode examples plus edge
+cases (single water / land cell, diagonal land); Java mirrors the
+same logic.

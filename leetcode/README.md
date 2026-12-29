@@ -130,3 +130,20 @@ Time O(rows × cols), space O(rows × cols) worst case for the DFS stack.
 Verified locally in Python against the LeetCode examples plus edge
 cases (single water / land cell, diagonal land); Java mirrors the
 same logic.
+
+## 29 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Modified binary search | [solution](python/search_rotated_sorted_array.py) | [solution](java/SearchRotatedSortedArray.java) |
+
+**33. Search in Rotated Sorted Array** — The array was sorted ascending
+and then rotated, so at any midpoint at least one half is still fully
+sorted. Compare `nums[lo]` with `nums[mid]` to find which half that is,
+check whether the target lies inside that sorted half's range, and
+discard the other half. Each step halves the search space, just like
+ordinary binary search, even though the whole array is not sorted.
+Time O(log n), space O(1). Verified locally in Python against the
+LeetCode examples plus edge cases (single element, no rotation,
+rotation by one, target at either end, empty); Java mirrors the
+same logic.

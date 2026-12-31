@@ -147,3 +147,37 @@ Time O(log n), space O(1). Verified locally in Python against the
 LeetCode examples plus edge cases (single element, no rotation,
 rotation by one, target at either end, empty); Java mirrors the
 same logic.
+
+## 30 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Bottom-up DP (unbounded knapsack) | [solution](python/coin_change.py) | [solution](java/CoinChange.java) |
+
+**322. Coin Change** — Let `dp[a]` be the fewest coins that make amount
+`a`, with `dp[0] = 0`. For each amount, try every coin as the last one
+used: `dp[a] = 1 + min(dp[a - coin])`. Amounts that cannot be formed stay
+at a sentinel above any valid answer, so an unreachable target returns
+`-1`. Unlike a greedy largest-coin-first pick, this is always optimal —
+with coins `[1, 3, 4]` and amount `6`, greedy gives `4+1+1` while the
+optimum is `3+3`.
+Time O(amount × number of coins), space O(amount). Verified locally in
+Python against the LeetCode examples plus edge cases (greedy-fails case,
+exact single coin, amount smaller than every coin, amount 100); Java
+mirrors the same logic.
+
+## 31 Dec 2026
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | DP with two rolling states | [solution](python/house_robber.py) | [solution](java/HouseRobber.java) |
+
+**198. House Robber** — Walk the street keeping only the best haul up to
+the previous house and up to the one before it. At each house, either
+skip it (keep the previous best) or rob it (add its amount to the best
+from two houses back, since adjacent houses cannot both be robbed), and
+take the larger. Keeping just two rolling states replaces the full
+`dp` array.
+Time O(n), space O(1). Verified locally in Python against the LeetCode
+examples plus edge cases (single house, two houses, zero amount); Java
+mirrors the same logic.

@@ -181,3 +181,20 @@ take the larger. Keeping just two rolling states replaces the full
 Time O(n), space O(1). Verified locally in Python against the LeetCode
 examples plus edge cases (single house, two houses, zero amount); Java
 mirrors the same logic.
+
+## 1 Jan 2027
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | Backtracking + used-marker | [solution](python/permutations.py) | [solution](java/Permutations.java) |
+
+**46. Permutations** — Build the ordering one element at a time: at each
+position try every value not yet used, mark it, recurse, then unmark it
+so sibling branches can use it again. A full-length ordering is a
+complete permutation, recorded as a copy because the working list keeps
+mutating. The unmark step is the whole trick — without it, later
+branches would wrongly see values as taken.
+Time O(n × n!), space O(n) besides the output. Verified locally in
+Python against the LeetCode examples plus edge cases (single element,
+empty, 4 elements giving 24 distinct permutations); Java mirrors the
+same logic.

@@ -198,3 +198,20 @@ Time O(n × n!), space O(n) besides the output. Verified locally in
 Python against the LeetCode examples plus edge cases (single element,
 empty, 4 elements giving 24 distinct permutations); Java mirrors the
 same logic.
+
+## 2 Jan 2027
+
+| # | Problem | Difficulty | Pattern | Python | Java |
+|---|---------|------------|---------|--------|------|
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | Backtracking by start index | [solution](python/subsets.py) | [solution](java/Subsets.java) |
+
+**78. Subsets** — Record the current subset at every visit, starting with
+the empty set. From a start index, append any later element and recurse
+past it, so elements are only taken in input order and each subset is
+built exactly once; popping after the recursive call restores the prefix
+for the next sibling choice. Contrast with 46. Permutations, where order
+matters and a used-marker replaces the start index.
+Time O(n × 2^n), space O(n) besides the output. Verified locally in
+Python against the LeetCode examples plus edge cases (empty, single
+element, 5 elements giving 32 distinct subsets); Java mirrors the same
+logic.
